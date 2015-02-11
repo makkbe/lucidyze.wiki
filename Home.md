@@ -1,4 +1,4 @@
-Welcome to the lucidyze wiki!handler - (server)
+handler - (server)
 	built on node.js or python?
 	simplistic web ui
 		pure?
